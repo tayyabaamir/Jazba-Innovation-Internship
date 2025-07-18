@@ -1,0 +1,176 @@
+html {
+  font-size: 62.5%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 4rem;
+  background-color: #1e88e5;
+  color: #fff;
+}
+
+.logo img {
+  height: 4rem;
+}
+
+.auth-buttons .btn {
+  margin-left: 1rem;
+  padding: 1rem 2rem;
+  background-color: #fff;
+  color: #1e88e5;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth-buttons .btn:hover {
+  background-color: #e0e0e0;
+}
+
+.hero {
+  text-align: center;
+  padding: 6rem 2rem;
+  background-color: #e3f2fd;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.8rem;
+}
+
+.travel-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 6rem;
+  gap: 4rem;
+  background-color: #fff;
+}
+
+
+
+.travel-image img {
+  width: 100%;
+  max-width: 40rem;
+  min-width: 30rem;
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+}
+
+.travel-text {
+  max-width: 50rem;
+}
+
+.travel-text h2 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+
+.travel-text p {
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  font-size: 1.4rem;
+  padding: 1rem 2rem;
+  background-color: #1e88e5;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #1565c0;
+}
+
+.footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: #1e88e5;
+  color: white;
+  font-size: 1.4rem;
+}
+
+@media (max-width: 67.625rem){
+
+    html{
+        font-size: 60% ;
+    }
+.travel-image img {
+  
+    /* 1082 pixels */
+  min-width: 30rem;
+ 
+}
+}
+
+@media (max-width: 54.9375rem){
+    /*879 pixels*/
+
+    html{
+        font-size: 57%;
+    }
+}
+
+@media (max-width: 52.375rem){
+    /*839 pixels*/
+
+    html{
+        font-size: 54%;
+    }
+}
+
+@media (max-width: 49.4375rem){
+
+    /*791 pixels*/
+    html{
+        font-size: 44%;
+    }
+}
+
+
+
+@media (max-width: 40.375rem){
+
+    /*646 pixels*/
+    html{
+        font-size: 41%;
+    }
+   
+
+}
+
+
+
+@media(max-width: 35.5rem){
+
+    /*568 pixels*/
+
+.travel-section {
+  display: flex;
+
+  background-color: #fff;
+  flex-direction: column-reverse;
+}
+
+
+
+
+}
+

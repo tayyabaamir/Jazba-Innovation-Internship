@@ -1,0 +1,27 @@
+body{
+    background-color: rgba(161, 199, 91, 0.625);
+    margin-top: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form{
+  background-color: rgb(156, 204, 98);
+  padding: 30px 40px;
+  border-radius: 10px;
+  
+  
+}
+
+form h2{
+    text-align: center;
+}
+
+form div{
+    
+  display: flex;
+  flex-direction: row;
+  gap: 4px;                 
+}
+

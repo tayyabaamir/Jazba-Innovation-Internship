@@ -1,0 +1,54 @@
+body{
+    background-color: white;
+
+}
+
+
+
+.fcontainer{
+  display:flex;
+  justify-content: center;
+  gap:40px ;
+  background-color:#1E293B;
+  color:#F8FAFC;
+  height:2vh;
+  padding:18px;
+  padding-bottom: 30px;
+  
+  
+}
+
+.logo{
+   
+    height: 30px;
+    padding-right: 400px;
+   
+}
+ body h3{
+    text-align: center;
+    text-decoration: underline;
+ }
+
+.fcontainer1 {
+    display: flex;
+    justify-content: space-between; 
+    gap: 200px 30px; 
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.card1,.card2,.card3,.card4,.card5,.card6,.card7,.card8{
+
+    background-color: #F1F5F9;
+    height:200px;
+    box-sizing: border-box;
+    width:300px;
+    border-radius: 10px;
+    padding:10px;
+    margin:px;
+
+
+}
+
+
+
