@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tayyab Aamir Ali - Software Engineer</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+</head>
+
+
+
+
+<body class="bg-white font-['Poppins']">
+
+ <nav class="bg-blue-600 text-white p-4 sticky top-0 z-50 shadow-md">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center">
+    <div class="text-xl font-bold">Tayyab Aamir Ali</div>
+    
+    <ul class="hidden md:flex space-x-6">
+      <li><a href="#about" class="hover:text-gray-200 transition duration-300">About</a></li>
+      <li><a href="#skills" class="hover:text-gray-200 transition duration-300">Skills</a></li>
+      <li><a href="#projects" class="hover:text-gray-200 transition duration-300">Projects</a></li>
+      <li><a href="#contact" class="hover:text-gray-200 transition duration-300">Contact</a></li>
+    </ul>
+
+    <button class="md:hidden focus:outline-none">
+      <i class="fas fa-bars text-xl"></i>
+    </button>
+
+    <ul id="mobile-menu" class="md:hidden flex-col space-y-4 mt-4 hidden text-center w-full">
+      <li><a href="#about" class="block py-2 text-white hover:text-gray-200">About</a></li>
+      <li><a href="#skills" class="block py-2 text-white hover:text-gray-200">Skills</a></li>
+      <li><a href="#projects" class="block py-2 text-white hover:text-gray-200">Projects</a></li>
+      <li><a href="#contact" class="block py-2 text-white hover:text-gray-200">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+
+<script type="module" src="./menuToggle.js"></script>
+
+
+
+<div class="grid grid-cols-1 md:grid-cols-2 max-w-7xl mx-auto px-4 py-8 md:py-12">
+    <section class="flex flex-col justify-center items-center md:items-start text-center md:text-left p-4 md:p-8">
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 md:mb-6 text-gray-800">Hi, I'm Tayyab Aamir Ali</h1>
+      <h2 class="text-xl sm:text-2xl md:text-3xl font-semibold mb-4 text-blue-600">Software Developer | Website Development Specialist</h2>
+      <p class="text-gray-600 text-base sm:text-lg max-w-xl mb-6 md:mb-8">
+        I build responsive real-time web apps with clean UI and modern technologies. Passionate about creating efficient, scalable solutions with JavaScript ecosystems.
+      </p>
+      <div class="flex gap-4">
+       <a href="assets/Resume.pdf" download="Resume.pdf" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 md:px-8 md:py-3 rounded-md transition duration-300 shadow-lg transform hover:scale-105 inline-block">
+  Download Resume
+</a>
+
+      </div>
+    </section>
+
+    <section class="flex justify-center items-center p-4 md:p-8 order-first md:order-last">
+      <img src="images/laptop.avif" alt="Web Developer workspace" class="w-full max-w-md lg:max-w-lg">
+    </section>
+</div>
+
+
+  <div class="bg-gray-100 py-12 md:py-16" id="about">
+    <h2 class="text-2xl md:text-3xl font-bold text-center mb-8 md:mb-12 text-blue-600">About Me</h2>
+    <div class="flex flex-col md:flex-row items-center gap-6 md:gap-12 justify-center max-w-7xl mx-auto px-4">
+      <div class="w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden bg-white flex items-center justify-center border-4 md:border-[6px] border-blue-500 shadow-lg">
+        <img src="images/me.png" alt="Tayyab Aamir Ali" class="w-full h-full object-cover">
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 md:gap-6 w-full max-w-3xl">
+        <div class="p-6 md:p-8 bg-white shadow-md md:shadow-lg rounded-xl hover:shadow-xl transition duration-300 h-full">
+          <h3 class="text-xl md:text-2xl font-bold mb-3 md:mb-4 text-blue-600">Who I am</h3>
+          <p class="text-gray-600 text-sm md:text-base">
+            I'm Tayyab Aamir Ali, a web developer and software engineering student specializing in building responsive web and mobile apps using modern technologies like ReactJS, React Native, and Node.js.
+          </p>
+        </div>
+
+        <div class="p-6 md:p-8 bg-white shadow-md md:shadow-lg rounded-xl hover:shadow-xl transition duration-300 h-full">
+          <h3 class="text-xl md:text-2xl font-bold mb-3 md:mb-4 text-blue-600">Education</h3>
+          <p class="text-gray-600 text-sm md:text-base">
+            I'm currently pursuing a B.S. in Software Engineering at Bahria University, Islamabad (H-11 Campus), having completed my 6th semester.
+          </p>
+        </div>
+
+        <div class="p-6 md:p-8 bg-white shadow-md md:shadow-lg rounded-xl hover:shadow-xl transition duration-300 h-full lg:col-span-2">
+          <h3 class="text-xl md:text-2xl font-bold mb-3 md:mb-4 text-blue-600">Interests</h3>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 md:gap-4">
+            <li class="flex items-start">
+              <i class="fas fa-code text-blue-500 mt-0.5 md:mt-1 mr-2 text-sm md:text-base"></i>
+              <span class="text-gray-600 text-sm md:text-base">Coding personal projects & exploring new tech</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-gamepad text-blue-500 mt-0.5 md:mt-1 mr-2 text-sm md:text-base"></i>
+              <span class="text-gray-600 text-sm md:text-base">Playing video games</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-book text-blue-500 mt-0.5 md:mt-1 mr-2 text-sm md:text-base"></i>
+              <span class="text-gray-600 text-sm md:text-base">Reading about software and innovation</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-music text-blue-500 mt-0.5 md:mt-1 mr-2 text-sm md:text-base"></i>
+              <span class="text-gray-600 text-sm md:text-base">Listening to music while working</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <section class="py-12 md:py-16 bg-white" id="skills">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-bold text-center mb-8 md:mb-12 text-blue-600">My Skills</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8">
+        <div class="p-6 md:p-8 bg-gray-50 rounded-xl shadow-md hover:shadow-xl transition duration-300 h-48 md:h-56 lg:h-64 flex flex-col">
+          <div class="flex items-center mb-2 md:mb-4">
+            <i class="fab fa-html5 text-2xl md:text-3xl lg:text-4xl text-orange-500 mr-3 md:mr-4"></i>
+            <h3 class="text-lg md:text-xl font-semibold">HTML5</h3>
+          </div>
+          <p class="text-gray-600 text-sm md:text-base flex-grow">Write clean, semantic, and accessible markup for modern web applications following best practices.</p>
+        </div>
+
+        <div class="p-6 md:p-8 bg-gray-50 rounded-xl shadow-md hover:shadow-xl transition duration-300 h-48 md:h-56 lg:h-64 flex flex-col">
+          <div class="flex items-center mb-2 md:mb-4">
+            <i class="fab fa-css3-alt text-2xl md:text-3xl lg:text-4xl text-blue-500 mr-3 md:mr-4"></i>
+            <h3 class="text-lg md:text-xl font-semibold">Tailwind CSS</h3>
+          </div>
+          <p class="text-gray-600 text-sm md:text-base flex-grow">Rapidly build custom, responsive UIs with utility-first CSS framework and design systems.</p>
+        </div>
+
+        <div class="p-6 md:p-8 bg-gray-50 rounded-xl shadow-md hover:shadow-xl transition duration-300 h-48 md:h-56 lg:h-64 flex flex-col">
+          <div class="flex items-center mb-2 md:mb-4">
+            <i class="fab fa-js text-2xl md:text-3xl lg:text-4xl text-yellow-500 mr-3 md:mr-4"></i>
+            <h3 class="text-lg md:text-xl font-semibold">JavaScript</h3>
+          </div>
+          <p class="text-gray-600 text-sm md:text-base flex-grow">Strong understanding of ES6+ features, asynchronous programming, and DOM manipulation.</p>
+        </div>
+
+        <div class="p-6 md:p-8 bg-gray-50 rounded-xl shadow-md hover:shadow-xl transition duration-300 h-48 md:h-56 lg:h-64 flex flex-col">
+          <div class="flex items-center mb-2 md:mb-4">
+            <i class="fab fa-react text-2xl md:text-3xl lg:text-4xl text-blue-400 mr-3 md:mr-4"></i>
+            <h3 class="text-lg md:text-xl font-semibold">ReactJS</h3>
+          </div>
+          <p class="text-gray-600 text-sm md:text-base flex-grow">Build fast, dynamic user interfaces using component architecture and React hooks.</p>
+        </div>
+
+        <div class="p-6 md:p-8 bg-gray-50 rounded-xl shadow-md hover:shadow-xl transition duration-300 h-48 md:h-56 lg:h-64 flex flex-col">
+          <div class="flex items-center mb-2 md:mb-4">
+            <i class="fab fa-node-js text-2xl md:text-3xl lg:text-4xl text-green-500 mr-3 md:mr-4"></i>
+            <h3 class="text-lg md:text-xl font-semibold">Node.js</h3>
+          </div>
+          <p class="text-gray-600 text-sm md:text-base flex-grow">Develop scalable server-side applications and RESTful APIs using JavaScript runtime.</p>
+        </div>
+
+        <div class="p-6 md:p-8 bg-gray-50 rounded-xl shadow-md hover:shadow-xl transition duration-300 h-48 md:h-56 lg:h-64 flex flex-col">
+          <div class="flex items-center mb-2 md:mb-4">
+            <i class="fab fa-github text-2xl md:text-3xl lg:text-4xl text-gray-800 mr-3 md:mr-4"></i>
+            <h3 class="text-lg md:text-xl font-semibold">GitHub</h3>
+          </div>
+          <p class="text-gray-600 text-sm md:text-base flex-grow">Version control and collaborative development using Git and GitHub workflows.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+<section class="py-12 md:py-16 bg-gray-100" id="projects">
+  <div class="max-w-7xl mx-auto px-4">
+    <h2 class="text-2xl md:text-3xl font-bold text-center mb-8 md:mb-12 text-blue-600">My Projects</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6 md:gap-8">
+
+
+
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+        <div class="h-56 sm:h-64 bg-green-50 flex items-center justify-center overflow-hidden">
+          <img src="images/Footyinsight.png" alt="Footy Insights Football Website" class="w-full h-full object-contain p-2">
+        </div>
+        <div class="p-5 md:p-6">
+          <h3 class="text-lg md:text-xl font-bold mb-2 text-blue-600">Footy Insights Football Website</h3>
+          <p class="text-gray-600 text-sm md:text-base mb-4">
+            A comprehensive football statistics website with live scores, player data, and team analytics.
+            Developed using React, Firebase, and sports API integrations.
+          </p>
+          <a href="https://github.com/tayyabaamir/footyinsights-football-website" target="_blank" 
+             class="text-blue-600 hover:text-blue-800 font-medium inline-flex items-center transition duration-300">
+            View Project <i class="fas fa-external-link-alt ml-2 text-xs"></i>
+          </a>
+        </div>
+      </div>
+     
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+        <div class="h-56 sm:h-64 bg-blue-50 flex items-center justify-center overflow-hidden">
+          <img src="images/store.png" alt="AI Pricing Footy Insights" class="w-full h-full object-contain p-2">
+        </div>
+        <div class="p-5 md:p-6">
+          <h3 class="text-lg md:text-xl font-bold mb-2 text-blue-600">AI Pricing Footy Insights Store</h3>
+          <p class="text-gray-600 text-sm md:text-base mb-4">
+            An AI-powered football analytics platform that provides pricing insights and player statistics.
+            Built with React, Node.js, and machine learning algorithms.
+          </p>
+          <a href="https://github.com/tayyabaamir/AI-pricing-footy-insights-store" target="_blank" 
+             class="text-blue-600 hover:text-blue-800 font-medium inline-flex items-center transition duration-300">
+            View Project <i class="fas fa-external-link-alt ml-2 text-xs"></i>
+          </a>
+        </div>
+      </div>
+      
+     
+      
+ 
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+        <div class="h-56 sm:h-64 bg-purple-50 flex items-center justify-center overflow-hidden">
+          <img src="images/Chatapp.jpg" alt="Real-time Chat Application" class="w-full h-full object-contain p-2">
+        </div>
+        <div class="p-5 md:p-6">
+          <h3 class="text-lg md:text-xl font-bold mb-2 text-blue-600">Real-time Chat Application</h3>
+          <p class="text-gray-600 text-sm md:text-base mb-4">
+            A real-time chat application with user authentication and message history.
+            Built with React, Node.js, Express, and Socket.io for instant messaging.
+          </p>
+          <a href="https://github.com/tayyabaamir/CHAT-APP" target="_blank" 
+             class="text-blue-600 hover:text-blue-800 font-medium inline-flex items-center transition duration-300">
+            View Project <i class="fas fa-external-link-alt ml-2 text-xs"></i>
+          </a>
+        </div>
+      </div>
+      
+
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+        <div class="h-56 sm:h-64 bg-yellow-50 flex items-center justify-center overflow-hidden">
+          <img src="images/student.png" alt="Student Feedback System" class="w-full h-full object-contain p-2">
+        </div>
+        <div class="p-5 md:p-6">
+          <h3 class="text-lg md:text-xl font-bold mb-2 text-blue-600">Student Feedback Management System</h3>
+          <p class="text-gray-600 text-sm md:text-base mb-4">
+            A full-stack application for collecting and analyzing student feedback on courses and instructors.
+            Developed with MERN stack (MongoDB, Express, React, Node.js).
+          </p>
+          <a href="https://github.com/tayyabaamir/Student-Feedback-Management-System" target="_blank" 
+             class="text-blue-600 hover:text-blue-800 font-medium inline-flex items-center transition duration-300">
+            View Project <i class="fas fa-external-link-alt ml-2 text-xs"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-12 md:py-16 bg-white" id="contact">
+  <div class="max-w-4xl mx-auto px-4 text-center">
+    <h2 class="text-2xl md:text-3xl font-bold mb-8 md:mb-12 text-blue-600">Get In Touch</h2>
+    <p class="text-gray-600 text-base md:text-lg mb-8 md:mb-12 max-w-2xl mx-auto">
+      Have a project in mind or want to discuss potential opportunities? Feel free to reach out!
+    </p>
+    
+    <div class="flex flex-row justify-center items-center gap-4 sm:gap-8 mb-8 md:mb-12 flex-wrap">
+      <a href="https://www.linkedin.com/in/tayyab-aamir-3131b0308" target="_blank" class="text-blue-600 hover:text-blue-800 transition duration-300 px-2">
+        <i class="fab fa-linkedin text-2xl sm:text-3xl md:text-4xl"></i>
+        <p class="mt-1 md:mt-2 text-xs sm:text-sm md:text-base">LinkedIn</p>
+      </a>
+      <a href="https://www.instagram.com/mr_tayyab_xx/" target="_blank" class="text-pink-600 hover:text-pink-800 transition duration-300 px-2">
+        <i class="fab fa-instagram text-2xl sm:text-3xl md:text-4xl"></i>
+        <p class="mt-1 md:mt-2 text-xs sm:text-sm md:text-base">Instagram</p>
+      </a>
+      <a href="mailto:tayyabaamir47@gmail.com" class="text-gray-600 hover:text-gray-800 transition duration-300 px-2">
+        <i class="fas fa-envelope text-2xl sm:text-3xl md:text-4xl"></i>
+        <p class="mt-1 md:mt-2 text-xs sm:text-sm md:text-base">Email</p>
+      </a>
+    </div>
+    
+  </div>
+</section>
+
+
+
+</body>
+</html>
