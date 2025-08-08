@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tayyab Aamir Ali - Full Stack Developer & UI/UX Designer. Building modern web applications with React, Node.js, and cutting-edge technologies." />
+  <meta name="keywords" content="Full Stack Developer, React, Node.js, JavaScript, Web Development, UI/UX Design" />
+  <meta name="author" content="Tayyab Aamir Ali" />
+  <meta property="og:title" content="Tayyab Aamir Ali - Full Stack Developer" />
+  <meta property="og:description" content="Professional portfolio showcasing web development projects and skills" />
+  <meta property="og:type" content="website" />
+  <title>Tayyab Aamir Ali - Full Stack Developer | UI/UX Designer</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.waves.min.js"></script>
+
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+
+<script type="module" src="./index.js"></script>
+
+<body>
+
+  <nav class="navbar sticky top-0 z-50 px-4 py-4" aria-label="Main Navigation">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <div class="text-2xl font-bold text-white">Tayyab Aamir Ali</div>
+      
+  
+      <ul class="hidden md:flex space-x-8">
+        <li><a href="#home" class="text-white hover:text-indigo-400 transition-all duration-300">Home</a></li>
+        <li><a href="#about" class="text-white hover:text-indigo-400 transition-all duration-300">About</a></li>
+        <li><a href="#skills" class="text-white hover:text-indigo-400 transition-all duration-300">Skills</a></li>
+        <li><a href="#projects" class="text-white hover:text-indigo-400 transition-all duration-300">Projects</a></li>
+        <li><a href="#contact" class="text-white hover:text-indigo-400 transition-all duration-300">Contact</a></li>
+      </ul>
+
+      
+      <button id="mobile-menu-btn" class="md:hidden text-white hover:text-indigo-400 transition-all duration-300" aria-label="Open mobile menu">
+        <i class="fas fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    
+    <div id="mobile-menu" class="mobile-menu md:hidden absolute top-full left-0 w-full bg-slate-900 border-t border-slate-700">
+      <ul class="px-4 py-4 space-y-4">
+        <li><a href="#home" class="block text-white hover:text-indigo-400 transition-all duration-300">Home</a></li>
+        <li><a href="#about" class="block text-white hover:text-indigo-400 transition-all duration-300">About</a></li>
+        <li><a href="#skills" class="block text-white hover:text-indigo-400 transition-all duration-300">Skills</a></li>
+        <li><a href="#projects" class="block text-white hover:text-indigo-400 transition-all duration-300">Projects</a></li>
+  
+        <li><a href="#contact" class="block text-white hover:text-indigo-400 transition-all duration-300">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <section id="home" class="hero-section relative overflow-hidden min-h-screen flex items-center">
+    <!-- VANTA WAVES Background -->
+    <div id="vanta-bg" class="absolute inset-0 w-full h-full z-0"></div>
+    <div class="absolute inset-0 bg-black/40 z-0"></div>
+    <div class="relative max-w-7xl mx-auto px-4 md:px-8 z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+       
+        <div class="text-center lg:text-left slide-in-left">
+          <h1 class="text-4xl md:text-6xl font-bold mb-6">
+            Hi, I'm <span class="text-indigo-500">Tayyab Aamir Ali</span>
+          </h1>
+          <h2 class="text-xl md:text-2xl font-semibold mb-6 typing-animation">
+            Software Developer | Website Development Specialist
+          </h2>
+          <p class="text-lg md:text-xl mb-8 text-slate-300 leading-relaxed">
+            I build responsive, real-time web applications with clean UI and modern technologies. 
+            Passionate about creating efficient, scalable solutions with cutting-edge JavaScript ecosystems.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+            <button class="btn-primary">
+              <i class="fas fa-download mr-2"></i>
+              Download Resume
+            </button>
+            
+          </div>
+        </div>
+
+        
+        <div class="hero-image-container slide-in-right">
+          <img src="./asset/me.png" alt="Tayyab Aamir Ali" class="profile-image w-72 h-72 md:w-96 md:h-96 object-cover">
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section id="about" class="py-20 bg-gradient-to-br from-[#0f172a] via-[#1e293b] to-[#0f172a]">
+    <div class="w-full px-6 lg:px-12">
+
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 fade-in">About Me</h2>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <div class="bg-[#1e293b] border border-slate-700 px-8 py-6 rounded-lg hover:scale-[1.02] hover:border-blue-500/50 transition-all duration-300 hover:shadow-lg hover:shadow-blue-500/20">
+                <div class="flex items-center mb-3">
+                    <div class="w-3 h-3 bg-blue-500 rounded-full mr-3"></div>
+                    <h3 class="text-xl font-bold text-white">Who I Am</h3>
+                </div>
+                <p class="text-gray-300 leading-relaxed">
+                    I'm <span class="text-blue-400 font-semibold">Tayyab Aamir Ali</span>, a passionate Full Stack Developer & UI/UX Designer dedicated to creating innovative digital experiences.
+                </p>
+            </div>
+
+            <div class="bg-[#1e293b] border border-slate-700 px-8 py-6 rounded-lg hover:scale-[1.02] hover:border-purple-500/50 transition-all duration-300 hover:shadow-lg hover:shadow-purple-500/20">
+                <div class="flex items-center mb-3">
+                    <div class="w-3 h-3 bg-purple-500 rounded-full mr-3"></div>
+                    <h3 class="text-xl font-bold text-white">Education</h3>
+                </div>
+                <p class="text-gray-300 leading-relaxed">
+                    Pursuing <span class="text-purple-400 font-semibold">B.S. in Software Engineering</span> at Bahria University, Islamabad with excellence.
+                </p>
+            </div>
+
+            <div class="bg-[#1e293b] border border-slate-700 px-8 py-6 rounded-lg hover:scale-[1.02] hover:border-cyan-500/50 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-500/20">
+                <div class="flex items-center mb-3">
+                    <div class="w-3 h-3 bg-cyan-500 rounded-full mr-3"></div>
+                    <h3 class="text-xl font-bold text-white">Technical Skills</h3>
+                </div>
+                <div class="space-y-2">
+                    <div class="flex items-center text-gray-300 text-sm">
+                        <span class="text-cyan-400 mr-2">▸</span> Frontend & Backend Development
+                    </div>
+                    <div class="flex items-center text-gray-300 text-sm">
+                        <span class="text-cyan-400 mr-2">▸</span> UI/UX Design & Prototyping
+                    </div>
+                    <div class="flex items-center text-gray-300 text-sm">
+                        <span class="text-cyan-400 mr-2">▸</span> Modern Framework Expertise
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-[#1e293b] border border-slate-700 px-8 py-6 rounded-lg hover:scale-[1.02] hover:border-green-500/50 transition-all duration-300 hover:shadow-lg hover:shadow-green-500/20">
+                <div class="flex items-center mb-3">
+                    <div class="w-3 h-3 bg-green-500 rounded-full mr-3"></div>
+                    <h3 class="text-xl font-bold text-white">Projects</h3>
+                </div>
+                <p class="text-gray-300 leading-relaxed">
+                    Developed multiple <span class="text-green-400 font-semibold">web & mobile applications</span>, including e-commerce platforms and dynamic portfolios.
+                </p>
+            </div>
+
+            <div class="bg-[#1e293b] border border-slate-700 px-8 py-6 rounded-lg hover:scale-[1.02] hover:border-yellow-500/50 transition-all duration-300 hover:shadow-lg hover:shadow-yellow-500/20">
+                <div class="flex items-center mb-3">
+                    <div class="w-3 h-3 bg-yellow-500 rounded-full mr-3"></div>
+                    <h3 class="text-xl font-bold text-white">Interests</h3>
+                </div>
+                <div class="space-y-2">
+                    <div class="flex items-center text-gray-300 text-sm">
+                        <span class=" text-cyan-400 mr-2">▸</span> Coding & Tech Innovation
+                    </div>
+                    <div class="flex items-center text-gray-300 text-sm">
+                        <span class="mr-2 text-cyan-400 ">▸</span> Gaming & Interactive Media
+                    </div>
+                    <div class="flex items-center text-gray-300 text-sm">
+                        <span class="mr-2 text-cyan-400 ">▸</span> Music Production
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-[#1e293b] border border-slate-700 px-8 py-6 rounded-lg hover:scale-[1.02] hover:border-red-500/50 transition-all duration-300 hover:shadow-lg hover:shadow-red-500/20">
+                <div class="flex items-center mb-3">
+                    <div class="w-3 h-3 bg-red-500 rounded-full mr-3"></div>
+                    <h3 class="text-xl font-bold text-white">Future Goals</h3>
+                </div>
+                <p class="text-gray-300 leading-relaxed">
+                    Committed to <span class="text-red-400 font-semibold">innovation</span>, contributing to open-source projects, and enhancing global UI/UX standards.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+
+  
+  <section id="skills" class="py-16 md:py-24 bg-slate-800">
+  <div class="max-w-7xl mx-auto px-4 md:px-8">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 fade-in">My Skills</h2>
+
+    <!-- Frontend Development -->
+    <div class="mb-12 fade-in">
+      <h3 class="text-2xl font-semibold mb-6 text-center">Frontend Development</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="card p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-medium">HTML5</span>
+            <span class="text-sm text-slate-400">95%</span>
+          </div>
+          <div class="skill-progress">
+            <div class="skill-progress-fill" style="width: 95%"></div>
+          </div>
+        </div>
+        <div class="card p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-medium">CSS3/Tailwind</span>
+            <span class="text-sm text-slate-400">90%</span>
+          </div>
+          <div class="skill-progress">
+            <div class="skill-progress-fill" style="width: 90%"></div>
+          </div>
+        </div>
+        <div class="card p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-medium">JavaScript</span>
+            <span class="text-sm text-slate-400">85%</span>
+          </div>
+          <div class="skill-progress">
+            <div class="skill-progress-fill" style="width: 85%"></div>
+          </div>
+        </div>
+        <div class="card p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-medium">React</span>
+            <span class="text-sm text-slate-400">80%</span>
+          </div>
+          <div class="skill-progress">
+            <div class="skill-progress-fill" style="width: 80%"></div>
+          </div>
+        </div>
+        <div class="card p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-medium">UI/UX Design</span>
+            <span class="text-sm text-slate-400">75%</span>
+          </div>
+          <div class="skill-progress">
+            <div class="skill-progress-fill" style="width: 75%"></div>
+          </div>
+        </div>
+        <div class="card p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-medium">Responsive Design</span>
+            <span class="text-sm text-slate-400">90%</span>
+          </div>
+          <div class="skill-progress">
+            <div class="skill-progress-fill" style="width: 90%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+      <!-- Backend Development -->
+    <div class="mb-12 fade-in">
+      <h3 class="text-2xl font-semibold mb-6 text-center">Backend Development</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="card p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-medium">Node.js</span>
+            <span class="text-sm text-slate-400">80%</span>
+          </div>
+          <div class="skill-progress">
+            <div class="skill-progress-fill" style="width: 80%"></div>
+          </div>
+        </div>
+        <div class="card p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-medium">Express.js</span>
+            <span class="text-sm text-slate-400">75%</span>
+          </div>
+          <div class="skill-progress">
+            <div class="skill-progress-fill" style="width: 75%"></div>
+          </div>
+        </div>
+        <div class="card p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-medium">MongoDB</span>
+            <span class="text-sm text-slate-400">70%</span>
+          </div>
+          <div class="skill-progress">
+            <div class="skill-progress-fill" style="width: 70%"></div>
+          </div>
+        </div>
+      </div>
+
+      
+    </div>
+
+
+  
+    
+      
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+<div class="fade-in">
+  <h3 class="text-2xl font-semibold mb-6 text-center">Tools & Technologies</h3>
+  <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6">
+
+
+    
+    <div class="card p-4 text-center">
+      <i class="devicon-visualstudio-plain text-4xl mb-2 text-blue-600"></i>
+      <span class="text-sm font-medium">Visual Studio</span>
+    </div>
+
+
+    <div class="card p-4 text-center">
+      <i class="devicon-github-original text-4xl mb-2 text-black"></i>
+      <span class="text-sm font-medium">GitHub</span>
+    </div>
+
+   
+
+
+    <div class="card p-4 text-center">
+      <i class="devicon-html5-plain text-4xl mb-2 text-orange-500"></i>
+      <span class="text-sm font-medium">HTML</span>
+    </div>
+
+ 
+    <div class="card p-4 text-center">
+      <i class="devicon-css3-plain text-4xl mb-2 text-blue-500"></i>
+      <span class="text-sm font-medium">CSS</span>
+    </div>
+
+  
+    <div class="card p-4 text-center">
+      <i class="devicon-javascript-plain text-4xl mb-2 text-yellow-400"></i>
+      <span class="text-sm font-medium">JavaScript</span>
+    </div>
+
+<div class="card p-4 text-center">
+  <i class="devicon-react-original text-4xl mb-2 text-blue-500"></i>
+  <span class="text-sm font-medium">React</span>
+</div>
+
+  </div>
+</div>
+  </div>
+    </div>
+  </section>
+
+  
+<section id="projects" class="py-16 md:py-24">
+  <div class="max-w-9xl mx-auto px-4 md:px-8">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 fade-in">Featured Projects</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+
+      <div class="card overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 fade-in">
+        <div class="h-48 bg-slate-800 flex items-center justify-center">
+          <img src="./asset/Footyinsight.png" alt="Footy Insights" class="w-full h-full object-cover">
+        </div>
+        <div class="p-6 mt-4">
+          <h3 class="text-xl font-bold mb-2">Footy Insights</h3>
+          <p class="text-slate-400 mb-4">A comprehensive football statistics website with live scores, player data, and team analytics.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="px-2 py-1 bg-indigo-500 text-white text-xs rounded">React</span>
+            <span class="px-2 py-1 bg-teal-500 text-white text-xs rounded">Firebase</span>
+            <span class="px-2 py-1 bg-blue-500 text-white text-xs rounded">API</span>
+          </div>
+          <div>
+            <a href="https://github.com/tayyabaamir/footyinsights-football-website" target="_blank" class="text-indigo-400 hover:text-indigo-300 transition-all duration-300">
+              <i class="fab fa-github mr-1"></i>Code
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="card overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 fade-in">
+        <div class="h-48 bg-slate-800 flex items-center justify-center">
+          <img src="./asset/store.png" alt="AI Pricing Store" class="w-full h-full object-cover">
+        </div>
+        <div class="p-6 mt-4">
+          <h3 class="text-xl font-bold mb-2">AI Pricing Store</h3>
+          <p class="text-slate-400 mb-4">An AI-powered football analytics platform that provides pricing insights and player statistics.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="px-2 py-1 bg-indigo-500 text-white text-xs rounded">React</span>
+            <span class="px-2 py-1 bg-teal-500 text-white text-xs rounded">Node.js</span>
+            <span class="px-2 py-1 bg-purple-500 text-white text-xs rounded">AI/ML</span>
+          </div>
+          <div>
+            <a href="https://github.com/tayyabaamir/AI-pricing-footy-insights-store" target="_blank" class="text-indigo-400 hover:text-indigo-300 transition-all duration-300">
+              <i class="fab fa-github mr-1"></i>Code
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Card 3 -->
+      <div class="card overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 fade-in">
+        <div class="h-48 bg-slate-800 flex items-center justify-center">
+          <img src="./asset/Chatapp.jpg" alt="Chat Application" class="w-full h-full object-cover">
+        </div>
+        <div class="p-6 mt-4">
+          <h3 class="text-xl font-bold mb-2">Real-time Chat App</h3>
+          <p class="text-slate-400 mb-4">A real-time chat application with user authentication and message history.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="px-2 py-1 bg-indigo-500 text-white text-xs rounded">React</span>
+            <span class="px-2 py-1 bg-teal-500 text-white text-xs rounded">Socket.io</span>
+            <span class="px-2 py-1 bg-green-500 text-white text-xs rounded">Express</span>
+          </div>
+          <div>
+            <a href="https://github.com/tayyabaamir/CHAT-APP" target="_blank" class="text-indigo-400 hover:text-indigo-300 transition-all duration-300">
+              <i class="fab fa-github mr-1"></i>Code
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Card 4 -->
+      <div class="card overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 fade-in">
+        <div class="h-48 bg-slate-800 flex items-center justify-center">
+          <img src="./asset/student.png" alt="Student Feedback" class="w-full h-full object-cover">
+        </div>
+        <div class="p-6 mt-4">
+          <h3 class="text-xl font-bold mb-2">Student Feedback System</h3>
+          <p class="text-slate-400 mb-4">A full-stack application for collecting and analyzing student feedback on courses and instructors.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="px-2 py-1 bg-indigo-500 text-white text-xs rounded">MERN</span>
+            <span class="px-2 py-1 bg-teal-500 text-white text-xs rounded">MongoDB</span>
+            <span class="px-2 py-1 bg-blue-500 text-white text-xs rounded">Express</span>
+          </div>
+          <div>
+            <a href="https://github.com/tayyabaamir/Student-Feedback-Management-System" target="_blank" class="text-indigo-400 hover:text-indigo-300 transition-all duration-300">
+              <i class="fab fa-github mr-1"></i>Code
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  
+  
+  <section id="contact" class="py-16 md:py-24">
+    <div class="max-w-4xl mx-auto px-4 md:px-8">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 fade-in">Get In Touch</h2>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+   
+        <div class="fade-in">
+          <form id="contact-form" class="space-y-6" novalidate>
+            <div id="form-message" class="hidden p-4 mb-4 rounded"></div>
+            <div>
+              <label for="from_name" class="block text-sm font-medium mb-2">Name</label>
+              <input type="text" id="from_name" name="from_name" class="form-input w-full" required>
+              <div class="text-red-500 text-sm mt-1 hidden" id="name-error">Please enter your name</div>
+            </div>
+            <div>
+              <label for="from_email" class="block text-sm font-medium mb-2">Email</label>
+              <input type="email" id="from_email" name="from_email" class="form-input w-full" required>
+              <div class="text-red-500 text-sm mt-1 hidden" id="email-error">Please enter a valid email</div>
+            </div>
+            <div>
+              <label for="message" class="block text-sm font-medium mb-2">Message</label>
+              <textarea id="message" name="message" rows="5" class="form-input w-full" required></textarea>
+              <div class="text-red-500 text-sm mt-1 hidden" id="message-error">Please enter your message</div>
+            </div>
+            <button type="submit" id="submit-btn" class="btn-primary w-full">
+              <i class="fas fa-paper-plane mr-2"></i>
+              <span id="submit-text">Send Message</span>
+              <span id="submit-spinner" class="hidden">
+                <i class="fas fa-spinner fa-spin"></i>
+              </span>
+            </button>
+          </form>
+        </div>
+
+        <div class="fade-in">
+          <div class="space-y-6">
+            <div>
+              <h3 class="text-xl font-semibold mb-4">Let's Connect</h3>
+              <p class="text-slate-300 leading-relaxed">
+                I'm always interested in new opportunities and exciting projects. 
+                Whether you have a question or just want to say hi, feel free to reach out!
+              </p>
+            </div>
+            
+            <div class="space-y-4">
+              <div class="flex items-center space-x-4">
+                <i class="fas fa-envelope text-indigo-400 text-xl"></i>
+                <a href="mailto:tayyabaamir47@gmail.com" class="text-slate-300 hover:text-indigo-400 transition-all duration-300">
+                  tayyabaamir47@gmail.com
+                </a>
+              </div>
+              <div class="flex items-center space-x-4">
+                <i class="fas fa-map-marker-alt text-indigo-400 text-xl"></i>
+                <span class="text-slate-300">Islamabad, Pakistan</span>
+              </div>
+            </div>
+
+           
+            <div>
+              <h4 class="text-lg font-semibold mb-4">Follow Me</h4>
+              <div class="flex space-x-4">
+                <a href="https://www.linkedin.com/in/tayyab-aamir-3131b0308" target="_blank" class="social-icon text-2xl">
+                  <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://github.com/tayyabaamir" target="_blank" class="social-icon text-2xl">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.instagram.com/mr_tayyab_xx/" target="_blank" class="social-icon text-2xl">
+                  <i class="fab fa-instagram"></i>
+                </a>
+            
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+<!-- VANTA.js and Three.js Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+<script>
+  // Initialize VANTA WAVES on hero section background
+  VANTA.WAVES({
+    el: "#vanta-hero-bg",
+    mouseControls: true,
+    touchControls: true,
+    gyroControls: false,
+    minHeight: 200.00,
+    minWidth: 200.00,
+    scale: 1.00,
+    scaleMobile: 1.00,
+    color: 0x141433,
+    shininess: 100.00,
+    waveHeight: 37.50,
+    waveSpeed: 1.65,
+    zoom: 1.57
+  });
+</script>
+</body>
+</html>
